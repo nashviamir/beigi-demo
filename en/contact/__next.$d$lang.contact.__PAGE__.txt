@@ -1,0 +1,35 @@
+3:"$Sreact.fragment"
+4:"/beigi-demo/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/beigi-demo/_next/static/chunks/41966nuft19-f.js"
+c:"/beigi-demo/_next/static/chunks/0_76dqtswxc0b.js"
+d:"/beigi-demo/_next/static/chunks/1j_ds8zgj5b7v.js"
+e:"/beigi-demo/_next/static/chunks/2xsww67bztu8m.js"
+f:"/beigi-demo/_next/static/chunks/1qh6ekzahv4n_.js"
+10:I[89421,["$b","$c","$d","$e","$f"],"Link"]
+11:I[5014,["$b","$c","$d","$e","$f"],"default"]
+12:I[75298,["$b","$c","$d","$e","$f"],"Words"]
+13:I[17405,["$b","$c","$d","$e","$f"],"TehranClock"]
+14:I[42113,["$b","$c","$d","$e","$f"],"ContactForm"]
+15:I[97367,["$4"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$4"],"$1b"]
+1d:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","nav",null,{"aria-label":"breadcrumb","className":"wrap pt-4 text-sm text-muted","children":[null,["$","ol",null,{"className":"flex flex-wrap items-center gap-1","children":[["$","li","/",{"className":"flex items-center gap-1","children":[false,["$","$L10",null,{"href":"/","className":"py-1 hover:text-ink","children":"Home"}]]}],["$","li","/contact",{"className":"flex items-center gap-1","children":[["$","$L11",null,{"icon":{"name":"chevron-left","size":24,"node":[["path",{"d":"m15 18-6-6 6-6","key":"1wnfg3"}]]},"className":"size-4 ltr:rotate-180","aria-hidden":true}],["$","span",null,{"aria-current":"page","className":"text-ink","children":"Contact"}]]}]]}]]}],["$","header",null,{"className":"wrap pb-7 pt-4 md:pb-10 md:pt-6","children":[["$","h1",null,{"className":"h1 max-w-4xl","children":["$","$L12",null,{"text":"Speak directly with our sales team"}]}],["$","p",null,{"className":"mt-2 max-w-2xl text-base leading-8 text-muted md:text-lg md:leading-9","children":"Saturday to Wednesday 9:00–18:00, Thursday 9:00–13:00"}]]}],["$","div",null,{"className":"wrap grid gap-8 lg:grid-cols-[1fr_1.4fr]","children":[["$","div",null,{"className":"card space-y-5 self-start p-5 md:p-8","children":[[["$","a","021-00000000",{"href":"#demo","className":"block w-fit font-display text-3xl font-black text-primary md:text-4xl","children":["$","span",null,{"dir":"ltr","children":"021-00000000"}]}],["$","a","09120000000",{"href":"#demo","className":"block w-fit font-display text-3xl font-black text-primary md:text-4xl","children":["$","span",null,{"dir":"ltr","children":"09120000000"}]}]],["$","$L13",null,{}],["$","div",null,{"className":"flex flex-wrap gap-2","children":[[["$","a","whatsapp",{"href":"#demo","target":"_blank","rel":"noopener","className":"btn btn-outline","children":"WhatsApp"}]],""]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-bold","children":"Address"}],["$","p",null,{"className":"mt-1 leading-8 text-muted","children":"Company address"}]]}],""]}],["$","div",null,{"className":"card p-5 md:p-8","children":[["$","h2",null,{"className":"h3 mb-4","children":"Leave a message"}],["$","$L14",null,{"channels":[{"key":"whatsapp","label":"WhatsApp"},{"key":"telegram","label":"Telegram"},{"key":"bale","label":"Bale"},{"key":"eitaa","label":"Eitaa"},{"key":"rubika","label":"Rubika"},{"key":"instagram","label":"Instagram"},{"key":"sms","label":"SMS"},{"key":"call","label":"Phone call"},{"key":"email","label":"Email"},{"key":"wechat","label":"WeChat"},{"key":"site","label":"This website"}]}]]}]]}]],[["$","script","script-0",{"src":"/beigi-demo/_next/static/chunks/1qh6ekzahv4n_.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$9"}}]]
+2:[["children",{"s":"contact","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["fonts","panel"]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f4f5f7"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact | BEIGI"}],["$","meta","1",{"name":"description","content":"Reach the wholesale team by phone, WhatsApp, Telegram, WeChat, email or live chat."}],["$","meta","2",{"name":"application-name","content":"BEIGI"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Contact"}],["$","meta","6",{"property":"og:description","content":"Reach the wholesale team by phone, WhatsApp, Telegram, WeChat, email or live chat."}],["$","meta","7",{"property":"og:url","content":"https://nashviamir.github.io/beigi-demo/en/contact"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://nashviamir.github.io/beigi-demo/og.jpg"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Contact"}],["$","meta","13",{"name":"twitter:description","content":"Reach the wholesale team by phone, WhatsApp, Telegram, WeChat, email or live chat."}],["$","meta","14",{"name":"twitter:image","content":"https://nashviamir.github.io/beigi-demo/og.jpg"}],["$","link","15",{"rel":"icon","href":"/beigi-demo/icon.svg?icon.0qjawb7thv59d.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"JXfGxa60BZJ_nZQRBo1mm"}
+17:null
+1f:true
+9:300
+9:C
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"
